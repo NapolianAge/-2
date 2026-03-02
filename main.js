@@ -1,0 +1,1 @@
+$('.parrallax-day').parallax({ imageSrc: })
